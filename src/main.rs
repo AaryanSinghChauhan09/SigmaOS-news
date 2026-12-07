@@ -14,9 +14,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     match args[0].as_str() {
         "add" => {
             if args.len() < 5 {
-                return Err(
-                    "usage: sigmaos-news add <id> <title> <url> <author> [content]".into(),
-                );
+                return Err("usage: sigmaos-news add <id> <title> <url> <author> [content]".into());
             }
             let content = if args.len() > 5 { &args[5] } else { "" };
             let item = sigmaos_news::NewsItem {
