@@ -46,3 +46,7 @@ Architecture inspired by:
 - SigmaOS News (announcement feed)
 - Debian News (news aggregation)
 - Fedora Updates System (release notes)
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-news-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
