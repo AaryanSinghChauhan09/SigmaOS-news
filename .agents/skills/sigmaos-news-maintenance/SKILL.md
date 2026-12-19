@@ -1,6 +1,6 @@
 ---
 name: sigmaos-news-maintenance
-description: Maintain SigmaOS-news (system): SigmaOS news component - SigmaOS news feed and announcement management
+description: "Maintain SigmaOS-news (system): SigmaOS news component - SigmaOS news feed and announcement management"
 ---
 
 # SigmaOS-news Maintenance & Parity Skill
