@@ -1,6 +1,6 @@
 # SigmaOS-news
 
-SigmaOS news component - SigmaOS news feed and announcement management
+SigmaOS news - SigmaOS news feed and announcement management.
 
 ## Overview
 
