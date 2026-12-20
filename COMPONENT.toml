@@ -1,7 +1,7 @@
 [component]
 name = "news"
 version = "0.1.0"
-description = "SigmaOS news component - SigmaOS news feed and announcement management"
+description = "SigmaOS news - SigmaOS news feed and announcement management"
 license = "GPL-3.0-or-later"
 category = "System"
 keywords = ["sigmaos", "news", "feed", "announcement", "management"]
