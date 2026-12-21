@@ -7,3 +7,6 @@ category = "System"
 keywords = ["sigmaos", "news", "feed", "announcement", "management"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-news"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-news.git"
+
+[maturity]
+status = "implemented"
