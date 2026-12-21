@@ -4,7 +4,7 @@ SigmaOS news - SigmaOS news feed and announcement management.
 
 ## Overview
 
-`SigmaOS-news` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-news` — SigmaOS news - SigmaOS news feed and announcement management. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
