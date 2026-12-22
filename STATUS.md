@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS news component - SigmaOS news feed and announcement management
+- **Description:** SigmaOS news - SigmaOS news feed and announcement management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `news` · Version `0.1.0` · Kind `-news` · Category `System`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
