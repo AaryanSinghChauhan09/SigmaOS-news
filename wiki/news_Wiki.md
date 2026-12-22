@@ -6,7 +6,7 @@ SigmaOS news component - SigmaOS news feed and announcement management
 
 SigmaOS-news is a SigmaOS component. **Category:** System
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-news`
 
 **Depends on:** (none)
 
