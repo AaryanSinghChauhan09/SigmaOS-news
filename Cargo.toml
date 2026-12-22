@@ -3,7 +3,7 @@ name = "sigmaos_news"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS news component - SigmaOS news feed and announcement management"
+description = "SigmaOS news - SigmaOS news feed and announcement management"
 
 [lib]
 name = "sigmaos_news"
